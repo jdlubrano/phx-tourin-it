@@ -6,7 +6,7 @@ defmodule TourinIt.TourStops.TourStop do
 
   schema "tour_stops" do
     field :destination, :string
-    field :occasion, Ecto.Enum, default: :dinner, values: [:breakfast, :dinner]
+    field :occasion, Ecto.Enum, default: :dinner, values: [:breakfast, :dinner, :happy_hour]
     field :start_date, :date
     field :end_date, :date
 

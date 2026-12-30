@@ -57,7 +57,7 @@ defmodule TourinItWeb.TourStopComponents do
     ~H"""
     <span class="capitalize">
       {raw(occasion_emoji(@occasion))}
-      {@occasion}
+      {Phoenix.Naming.humanize(@occasion)}
     </span>
     """
   end
@@ -80,6 +80,13 @@ defmodule TourinItWeb.TourStopComponents do
           "&#127837;",
           "&#127843;",
           "&#129385;"
+        ])
+
+      :happy_hour ->
+        Enum.random([
+          "&#127864;",
+          "&#127866;",
+          "&#127867;"
         ])
     end
   end
