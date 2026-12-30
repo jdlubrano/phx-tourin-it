@@ -3,7 +3,7 @@ defmodule TourinIt.Repo.Migrations.CreateUsersAuthTables do
 
   def change do
     create table(:users) do
-      add :username, :string, null: false, collate: :nocase
+      add :username, :string, null: false, collation: :nocase
       add :admin, :boolean, default: false, null: false
       add :notification_url, :string
 
