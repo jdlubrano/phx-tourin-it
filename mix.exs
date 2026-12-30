@@ -90,4 +90,3 @@ defmodule TourinIt.MixProject do
     ]
   end
 end
-
